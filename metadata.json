@@ -1,0 +1,6 @@
+{
+  "name": "InhaTC Market - 인하공전 마켓",
+  "description": "인하공업전문대학 재학생 전용 캠퍼스 안심 직거래 장터",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
